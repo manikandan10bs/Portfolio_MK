@@ -200,6 +200,8 @@ export default function Hero({ profile }) {
                   <img
                     src={photoPath}
                     alt="Manikandan N. — AI/ML Developer"
+                    fetchPriority="high"
+                    decoding="async"
                     className="w-full h-full object-cover block select-none pointer-events-none"
                     onError={() => setImgError(true)}
                   />

@@ -1,4 +1,4 @@
-import profilePhotoImg from "../assets/images/Gemini_Generated_Image_v5in7hv5in7hv5in.png";
+import profilePhotoImg from "../assets/images/profile-photo.jpg";
 
 /**
  * Personal & Brand Profile for Manikandan N. (Mr.MK)
